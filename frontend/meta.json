@@ -1,0 +1,77 @@
+{
+ "ARB_V1": {
+  "address": "0xdffe8a4a4103f968ffd61fd082d08c41dcf9b940",
+  "chain": "arb",
+  "name": null,
+  "symbol": null,
+  "supply": 722,
+  "sampleURI": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmbcsHqzCRftcymioKPMBPPu22H7cMsafu76fu3e9Fk5yz",
+  "sampleMeta": {
+   "name": "beach",
+   "desc": "rainy beach",
+   "image": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmUx9h5UPx2iiJboyHpCJxpGZtab9nFVdzpkNWn4njcnMD"
+  }
+ },
+ "ARB_V2": {
+  "address": "0xddfb1a53e7b73dba09f79fca24765c593d447a80",
+  "chain": "arb",
+  "name": null,
+  "symbol": null,
+  "supply": 437,
+  "sampleURI": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmbxSguTTHaTscaPmrptE2xt4JpXP3T8udBsstt6ph59Sb",
+  "sampleMeta": {
+   "name": "Ethoughts",
+   "desc": "https://warpcast.com/ethoughts/0x42b8bc77\n\nGlad to help testing arb",
+   "image": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmYS7H3xBv83pqxfbmpxZG8q4fCBRkfFndsk4SntKn9bm3"
+  }
+ },
+ "ARB_V3": {
+  "address": "0x27e117cc9a8da363442e7bd0618939e3eeeacf6a",
+  "chain": "arb",
+  "name": null,
+  "symbol": null,
+  "sampleURI": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmSvpw5s152VAzrRp4b8KPYFqcdpDR5xEXvJepuaTUtkVE",
+  "sampleMeta": {
+   "name": "Superstitions ",
+   "desc": "AZ 2016",
+   "image": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmVLrqMABaeSU23NTfvqnJhmyxKY3K4BhUKMmC8SMZgXFh"
+  }
+ },
+ "BASE_V2": {
+  "address": "0xddfb1a53e7b73dba09f79fca24765c593d447a80",
+  "chain": "base",
+  "name": null,
+  "symbol": null,
+  "supply": 5320,
+  "sampleURI": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmQ5sSwQDwjg3aWPtWpedyJMkWEPaAREY6WT2iuGG6ovW1",
+  "sampleMeta": {
+   "name": "NFT On Base",
+   "desc": "First NFT On Base /Poidh",
+   "image": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmZDmhygVY4ivsFd5Uppz6SivsiT5F2rUARCE8jxnt9pnT"
+  }
+ },
+ "BASE_V3": {
+  "address": "0x27e117cc9a8da363442e7bd0618939e3eeeacf6a",
+  "chain": "base",
+  "name": null,
+  "symbol": null,
+  "sampleURI": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmZgucRu3RAmcia7oyXo2t9ZREZA3TveY1YLW9ru9Px2nf",
+  "sampleMeta": {
+   "name": "we made it!",
+   "desc": "road trip dec 2025 somewhere in the middle of Oregon",
+   "image": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmbABhw1dPAb4Ry7yBxupN6QNpUjJDTYZx7wDAVrcbFa1z"
+  }
+ },
+ "MAIN_V3": {
+  "address": "0x9c5f45d5e1382e4058d334d93c6c01442012a4d9",
+  "chain": "eth",
+  "name": null,
+  "symbol": null,
+  "sampleURI": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmW9uRotN5RsKPzMjCUgHaB2xnuvonLLqcxXVzvQdHJNYz",
+  "sampleMeta": {
+   "name": "out in the Hoh",
+   "desc": "2020 trip ",
+   "image": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmQt7fjyocXWyJAojrNaR4KFeUicCkx4obu7aUNAuTrMCj"
+  }
+ }
+}
